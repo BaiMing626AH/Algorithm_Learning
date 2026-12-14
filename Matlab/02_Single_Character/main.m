@@ -7,7 +7,7 @@ for i = 1:len
     for j = i+1:len
         if str(i) == str(j)
             fprintf('NO\n');
-            return;  
+            return;
         end
     end
 end
