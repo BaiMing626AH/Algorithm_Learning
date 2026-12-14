@@ -13,3 +13,5 @@ D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\obj\Debug\net10.0\refin
 D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\obj\Debug\net10.0\03_Another_Arrangement.pdb
 D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\obj\Debug\net10.0\03_Another_Arrangement.genruntimeconfig.cache
 D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\obj\Debug\net10.0\ref\03_Another_Arrangement.dll
+D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\bin\Debug\net10.0\03_Another_Arrangement.runtimeconfig.dev.json
+D:\Programe\Algorithm_Learning\C#\03_Another_Arrangement\obj\Debug\net10.0\03_Anoth.87C16A6C.Up2Date

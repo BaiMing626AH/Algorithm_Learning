@@ -1,6 +1,7 @@
 import java.util.Scanner;
+import lib.SortUtils;
 
-public class App_03 {
+public class Another_Arrangement {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

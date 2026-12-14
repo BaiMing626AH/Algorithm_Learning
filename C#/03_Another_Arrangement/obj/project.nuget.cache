@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "lrM3Qnw4H0g=",
+  "dgSpecHash": "NwkDNiOpC/4=",
   "success": true,
   "projectFilePath": "D:\\Programe\\Algorithm_Learning\\C#\\03_Another_Arrangement\\03_Another_Arrangement.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\16427\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.16\\microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\16427\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.16\\microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\16427\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.16\\microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\16427\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.16\\microsoft.netcore.app.host.win-x64.10.0.16.nupkg.sha512"
+  ],
   "logs": []
 }

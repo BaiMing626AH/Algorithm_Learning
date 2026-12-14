@@ -1,3 +1,5 @@
+package lib;
+
 public class SortUtils {
 
     public static void Sort(char[] arr) {

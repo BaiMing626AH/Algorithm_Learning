@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class App_02 {
+public class Single_Character {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         String str = scanner.next(); // 读取一个字符串（遇空白结束）
