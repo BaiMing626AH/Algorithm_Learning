@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("01_Two_Sum")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f1cf0d4beb280070305df1e7dfb750b9f5a9ecc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40d7f6ad81435fc2cacf580910353cd1480678c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("01_Two_Sum")]
 [assembly: System.Reflection.AssemblyTitleAttribute("01_Two_Sum")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
