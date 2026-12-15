@@ -1,3 +1,5 @@
 <Solution>
-  <Folder Name="/C#/" />
+  <Folder Name="/C#/">
+    <Project Path="C#/01_Two_Sum/01_Two_Sum.csproj" />
+  </Folder>
 </Solution>
