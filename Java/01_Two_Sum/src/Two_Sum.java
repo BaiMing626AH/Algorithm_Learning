@@ -1,17 +1,19 @@
 import java.util.Scanner;
 
-import Lib.Solution;
+import Lib.TwoSum;
 
-public class App {
+public class Two_Sum {
+    private static final int MAX_DIGITS = 100;
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("输入一个整数数组 nums 的大小 (2-100): ");
+        System.out.printf("输入一个整数数组 nums 的大小 (2-%d): ", MAX_DIGITS);
         if (!scanner.hasNextInt()) {
             return;
         }
         int numsSize = scanner.nextInt();
-        if (numsSize < 2 || numsSize > 100) {
+        if (numsSize < 2 || numsSize > MAX_DIGITS) {
             return;
         }
 
@@ -36,7 +38,7 @@ public class App {
             return;
         }
 
-        int[] result = new Solution().twoSum(nums, target);
+        int[] result = new TwoSum().twoSum(nums, target);
         if (result.length == 2) {
             System.out.printf("[%d, %d]%n", result[0], result[1]);
         }

@@ -3,13 +3,15 @@
 
 #include "Lib/Two_Sum.h"
 
+#define MAX_DIGITS 100
+
 int main()
 {
     int numsSize;
     int target;
 
-    std::cout << "输入一个整数数组 nums 的大小 (2-100): ";
-    if (!(std::cin >> numsSize) || numsSize < 2 || numsSize > 100)
+    std::cout << "输入一个整数数组 nums 的大小 (2-" << MAX_DIGITS << "): ";
+    if (!(std::cin >> numsSize) || numsSize < 2 || numsSize > MAX_DIGITS)
         return 1;
 
     std::vector<int> nums(numsSize);

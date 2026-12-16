@@ -29,7 +29,7 @@ def main() -> int:
     if target < -10**9 or target > 10**9:
         return 1
 
-    result = Solution().two_sum(nums, target)
+    result = Solution().twoSum(nums, target)
     if len(result) != 2:
         return 1
 

@@ -11,7 +11,7 @@ int main()
     int target;
     int *rt;
 
-    printf("输入一个整数数组 nums 的 大小 (2-100): ");
+    printf("输入一个整数数组 nums 的 大小 (2-%d): ", MAX_DIGITS);
     if (scanf("%d", &numsSize) != 1 || numsSize < 2 || numsSize > MAX_DIGITS)
         return 1;
     printf("输入整数数组 nums 的元素 (每个元素范围为 -10^9 到 10^9): ");

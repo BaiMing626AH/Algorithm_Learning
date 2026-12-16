@@ -3,7 +3,7 @@ package Lib;
 import java.util.HashMap;
 import java.util.Map;
 
-public class Solution {
+public class TwoSum {
     public int[] twoSum(int[] nums, int target) {
         Map<Integer, Integer> idx = new HashMap<>();
 

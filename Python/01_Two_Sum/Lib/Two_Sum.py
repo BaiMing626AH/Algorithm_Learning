@@ -1,5 +1,5 @@
 class Solution:
-    def two_sum(self, nums: list[int], target: int) -> list[int]:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
         seen: dict[int, int] = {}
 
         for index, num in enumerate(nums):
