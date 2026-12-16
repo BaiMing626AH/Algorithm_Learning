@@ -2,15 +2,17 @@
 
 #include "Lib/Two_Sum.h"
 
+#define MAX_DIGITS 100
+
 int main()
 {
-    int nums[100];
+    int nums[MAX_DIGITS];
     int numsSize;
     int target;
     int *rt;
 
     printf("输入一个整数数组 nums 的 大小 (2-100): ");
-    if (scanf("%d", &numsSize) != 1 || numsSize < 2 || numsSize > 100)
+    if (scanf("%d", &numsSize) != 1 || numsSize < 2 || numsSize > MAX_DIGITS)
         return 1;
     printf("输入整数数组 nums 的元素 (每个元素范围为 -10^9 到 10^9): ");
     for (int i = 0; i < numsSize; i++)
