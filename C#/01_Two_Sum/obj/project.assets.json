@@ -8,7 +8,7 @@
     "net11.0": []
   },
   "packageFolders": {
-    "C:\\Users\\baiming\\.nuget\\packages\\": {}
+    "C:\\Users\\16427\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
@@ -16,11 +16,11 @@
       "projectUniqueName": "D:\\Programe\\Algorithm_Learning\\C#\\01_Two_Sum\\01_Two_Sum.csproj",
       "projectName": "01_Two_Sum",
       "projectPath": "D:\\Programe\\Algorithm_Learning\\C#\\01_Two_Sum\\01_Two_Sum.csproj",
-      "packagesPath": "C:\\Users\\baiming\\.nuget\\packages\\",
+      "packagesPath": "C:\\Users\\16427\\.nuget\\packages\\",
       "outputPath": "D:\\Programe\\Algorithm_Learning\\C#\\01_Two_Sum\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\baiming\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\16427\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
