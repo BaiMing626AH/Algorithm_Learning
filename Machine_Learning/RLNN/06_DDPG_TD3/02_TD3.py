@@ -8,7 +8,7 @@ import torch
 import os
 os.environ['KMP_DUPLICATE_LIB_OK']='True'
 
-class Inverted_Pendulum(gymnasium.Wrapper):
+class ENV_Pendulum(gymnasium.Wrapper):
     
     def __init__(self):
         env = gymnasium.make('Pendulum-v1', render_mode='rgb_array')
@@ -223,7 +223,7 @@ class TD3_Agent:
         pass
 
 def main():
-    env = Inverted_Pendulum()
+    env = ENV_Pendulum()
     env.Reset()
     pool = Pool()
     model = TD3_Agent()

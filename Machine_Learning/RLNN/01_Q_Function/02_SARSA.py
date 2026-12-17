@@ -8,7 +8,7 @@ import random
 import os
 os.environ['KMP_DUPLICATE_LIB_OK']='True'
 
-class IceLake(gymnasium.Wrapper):
+class ENV_FrozenLake(gymnasium.Wrapper):
 
     def __init__(self):
         env = gymnasium.make('FrozenLake-v1',render_mode='rgb_array',is_slippery=False)
@@ -95,7 +95,7 @@ class Pool:
         pass
 
 def main():
-    env = IceLake()
+    env = ENV_FrozenLake()
     env.Reset()
     pool = Pool(env)
     Q = np.zeros((16,4))

@@ -8,7 +8,7 @@ import torch
 import os
 os.environ['KMP_DUPLICATE_LIB_OK']='True'
 
-class Hoverboard(gymnasium.Wrapper):
+class ENV_CartPole(gymnasium.Wrapper):
     
     def __init__(self):
         env = gymnasium.make('CartPole-v1', render_mode='rgb_array')
@@ -125,7 +125,7 @@ class ReNetwork(torch.nn.Module):
         pass
 
 def main():
-    env = Hoverboard()
+    env = ENV_CartPole()
     model = ReNetwork()
     model.Train(env)
     env.Play(model, True)[-1]

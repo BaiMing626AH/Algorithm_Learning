@@ -8,7 +8,7 @@ import torch
 import os
 os.environ['KMP_DUPLICATE_LIB_OK']='True'
 
-class Hoverboard(gymnasium.Wrapper):
+class ENV_CartPole(gymnasium.Wrapper):
     
     def __init__(self):
         env = gymnasium.make('CartPole-v1', render_mode='rgb_array')
@@ -144,7 +144,7 @@ class QNetwork(torch.nn.Module):
                 
 
 def main():
-    env = Hoverboard()
+    env = ENV_CartPole()
     env.Reset()
     pool = Pool()
     model = QNetwork()
